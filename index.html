@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wanderlight • Gallery</title>
+  <link rel="stylesheet" href="123.css" />
+  <script defer src="index.js"></script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <h1 class="logo">Photo Gallery L</h1>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#" aria-current="page">Gallery</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="album-nav" aria-label="Albums">
+      <ul class="tablist" role="tablist"></ul>
+    </nav>
+
+    <!-- Cars -->
+    <section class="album" data-album-id="cars" aria-label="Cars">
+      <h3>Cars</h3>
+      <ul class="gallery" data-album="cars">
+        <li class="slide"><figure><img src="cars/poor.jpg" alt="Red 1975 Porsche 911"><figcaption>Beautiful red 1975 Porsche 911</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/camero.jpg" alt="Chevrolet Camaro in dim storage"><figcaption>I shot this while doing a job for a luxury automotive storage facility in Baltimore, MD. I wanted to create an ominous sense of intrigue, giving the feeling of a space that was both expansive and enclosed. I enjoy the journey my eyes take from the focal point of the headlamps to the contours of the Camaro’s body, and then to the backdrop of stacked automobiles.</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/maclaren.jpg" alt="McLaren coupe"><figcaption>No bio</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/mercedez.jpg" alt="Mercedes sedan at night"><figcaption>High Roller</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/multiple.jpg" alt="BMW museum interior"><figcaption>BMW Museum</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/mustang.jpg" alt="Black sports car front"><figcaption>Black sports car front</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/rich.jpg" alt="Luxury car profile"><figcaption>No bio</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/srt.jpg" alt="Dodge SRT front"><figcaption>If you download please help grow my Instagram @studio_alexander THANK YOU</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/dark.jpg" alt="Dark Mustang in field"><figcaption>Dark Horse</figcaption></figure></li>
+        <li class="slide"><figure><img src="cars/classic.jpg" alt="Classic car in fog"><figcaption>Moody shots</figcaption></figure></li>
+      </ul>
+    </section>
+
+    <!-- Nature -->
+    <section class="album" data-album-id="ocean" aria-label="Nature">
+      <h3>Nature</h3>
+      <ul class="gallery" data-album="ocean">
+        <li class="slide"><figure><img src="nature/waves.jpg" alt="Ocean ripple"><figcaption>Ocean Ripple</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/bubbles.jpg" alt="Underwater bubbles"><figcaption>No bio</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/sand.jpg" alt="North Shore Oahu beach"><figcaption>The last night of a two week stay on the North Shore of Oahu, Hawaii.</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/blue.jpg" alt="Blue ocean horizon"><figcaption>No bio</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/glare.jpg" alt="Underwater light glare"><figcaption>Underwater and lights</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/free.jpg" alt="Hiker on mountain ridge"><figcaption>Alone in the unspoilt wilderness</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/tree.jpg" alt="Conifer sapling"><figcaption>Conifer sapling</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/cirlce.jpg" alt="Circular forest clearing"><figcaption>No bio</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/gwaves.jpg" alt="Grassland in Xinjiang, China"><figcaption>Body Grassland in Yili, Xinjiang, China</figcaption></figure></li>
+        <li class="slide"><figure><img src="nature/color.jpg" alt="Smoky Yosemite valley"><figcaption>I was freezing cold staying in the tent cabins in Half Dome Village in Yosemite Valley with my dad who was there for work, so I got up and drove around the valley at 6 am. The valley was filled with thick smoke. I really love the symmetry and smooth gradients the smoke produces.</figcaption></figure></li>
+      </ul>
+    </section>
+
+    <div id="slideshow-ui" class="slideshow-ui" hidden>
+      <div class="caption" id="slide-caption" aria-live="polite"></div>
+      <div class="bio" id="slide-bio" aria-live="polite" hidden></div>
+      <div class="controls" aria-label="Slideshow controls">
+        <button type="button" class="btn prev" id="prevBtn" aria-label="Previous slide">◀ Prev</button>
+        <button type="button" class="btn next" id="nextBtn" aria-label="Next slide">Next ▶</button>
+        <button type="button" class="btn toggle" id="toggleBtn" aria-label="Pause autoplay">⏸ Pause</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <p>© 2025 Photo Gallery L — educational demo for Diablo Valley College. Photos: Unsplash.</p>
+    </div>
+  </footer>
+</body>
+</html>
